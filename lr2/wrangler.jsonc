@@ -1,0 +1,18 @@
+{
+  "name": "lr1-books",
+  "main": "src/entry.py",
+  "compatibility_date": "2026-09-01",
+  "compatibility_flags": ["python_workers", "disable_python_external_sdk"],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "lr1-db",
+      "database_id": "9533e207-9ff6-4d59-8773-6b8b8f9b1934"
+    }
+  ],"assets": {
+  "directory": "./public"
+},
+"vars": {
+  "FIREBASE_API_KEY": "AIzaSyBtrS3-iv68bBRGHeDZSoJ-pZslJfHqGAs"
+}
+}
