@@ -1,0 +1,2 @@
+# Пакет Python для контейнера: Remote Config (firebase_admin).
+firebase-admin==7.7.0

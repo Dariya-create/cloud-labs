@@ -1,0 +1,1 @@
+-- колонка owner_uid вже додана в schema.sql
